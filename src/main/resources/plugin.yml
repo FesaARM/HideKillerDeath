@@ -1,0 +1,5 @@
+name: HideKillerDeath
+version: 1.0.0
+main: dev.hidekiller.HideKillerDeath
+api-version: '1.21'
+description: Hides killer name and weapon in death messages when the killer is invisible or vanished.
