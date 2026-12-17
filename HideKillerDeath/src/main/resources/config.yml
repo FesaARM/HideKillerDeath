@@ -1,0 +1,10 @@
+# Placeholder: <victim>
+messages:
+  killed: "<victim> was killed"
+  burned: "<victim> burned to death"
+
+detect:
+  # Killer has the Invisibility potion effect
+  invisibility-potion: true
+  # Killer is vanished (SuperVanish, PremiumVanish, EssentialsX)
+  vanish-plugins: true
